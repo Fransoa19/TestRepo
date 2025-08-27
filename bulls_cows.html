@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta charset="utf-8">
+   
+    <title></title>
+<style>
+  .main{
+    background-color: gray;
+    height: 90vh;
+    width: 500px;
+    display: flex;
+    border-radius: 50px;
+    padding: 20px;
+  }
+  html, body {
+  height: 100%;           
+  margin: 0;              
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+    .proposed-player-moves {
+      display: flex;
+      flex-direction: column;
+      
+    }
+     .player-move {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+     width: 100%;
+      
+    }
+    .button {
+      width: 40px;
+      height: 40px;
+      background-color: gray;
+      border-radius: 20px;
+      border: 10px solid darkgray;
+      box-sizing: border-box;
+    }
+    .choice{
+        width: 40px;
+      height: 40px;
+        border-radius: 20px;
+        border: none;
+        background-color: red;
+        cursor: pointer;
+    }
+
+</style>
+  </head>
+  <body>
+    <div class="main">
+        <div class="button">
+
+        </div>
+          <button class="choice"></button>
+    </div>
+    
+    <script>
+      document.querySelector('.choice').addEventListener('click', ()=>{
+
+        document.querySelector('.button').classList.add('choice')
+      });
+    </script>
+  </body>
+</html>
